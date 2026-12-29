@@ -28,7 +28,7 @@ description: >-
 
 ## Testing & Pre-Commit Verification
 1. **Native Test Runner**: Prefer Node's built-in `node:test` + `node:assert/strict` (zero Jest/Mocha overhead).
-2. **Fast Parallel Syntax Gate**: Run `node scripts/check-syntax.mjs` (parallel `node --check` across all `.js`/`.mjs` files).
+2. **Fast Parallel Syntax Gate**: Run `node assets/scripts/check-syntax.mjs` (parallel `node --check` across all `.js`/`.mjs` files).
 3. **Targeted Iteration, Full Final Gate**:
    - While iterating, run targeted tests with compact output: `node --test --test-reporter=dot tests/<file>.test.mjs` or `go test ./internal/<pkg>`.
    - Before finishing, run the full validation suite:

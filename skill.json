@@ -49,5 +49,21 @@
     "agents": {
       "supported": true
     }
+  },
+  "triggers": {
+    "globs": [
+      "**/*.mjs",
+      "**/*.js",
+      "**/*.ts",
+      "tests/**/*.test.*"
+    ],
+    "keywords": [
+      "refactor",
+      "test",
+      "lint",
+      "syntax",
+      "code review",
+      "qa"
+    ]
   }
 }
