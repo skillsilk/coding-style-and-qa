@@ -1,4 +1,4 @@
-# Coding Style & QA (`willitscale/coding-style-and-qa`)
+# Coding Style & QA (`skill-silk/coding-style-and-qa`)
 
 > **Visibility:** Public Skill Silk package (`"visibility": "public"`) · License: MIT
 
@@ -16,11 +16,11 @@ Coding style, project layout, zero-dependency philosophy, TypeScript vs native E
 Install directly from Skill Silk:
 
 ```bash
-silk add willitscale/coding-style-and-qa
+silk add skill-silk/coding-style-and-qa
 ```
 
 ## Publishing / Syncing
 
-1. Push this repository to a **public** GitHub repository at `https://github.com/willitscale/coding-style-and-qa`.
+1. Push this repository to a **public** GitHub repository at `https://github.com/skill-silk/coding-style-and-qa`.
 2. In your Skill Silk dashboard, link the repository with `skillPath: "."`.
 3. Trigger **Sync Now** or push/release to publish immutable public archives.
