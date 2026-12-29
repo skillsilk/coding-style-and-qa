@@ -4,9 +4,9 @@
   "name": "willitscale/coding-style-and-qa",
   "version": "1.0.0",
   "title": "Coding Style & QA",
-  "visibility": "private",
+  "visibility": "public",
   "description": "Coding style, project layout, zero-dependency philosophy, TypeScript vs native ESM conventions, native node:test testing, syntax checking, byte-identical mirror assertions, and Terraform formatting standards. Use when writing, refactoring, or reviewing backend, frontend, SDK, or IaC code.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "repository": "https://github.com/willitscale/coding-style-and-qa",
   "keywords": [
     "esm",
